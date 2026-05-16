@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Nova Coffee — Premium Hot & Cold Drinks</title>
+  <meta name="description" content="Nova Coffee is a specialty coffee shop offering premium hot and cold drinks. Experience exceptional quality and a memorable café atmosphere." />
+  <meta name="keywords" content="coffee shop, hot drinks, cold drinks, specialty coffee, café, Nova Coffee" />
+  <meta name="author" content="Nova Coffee" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nova Coffee — Premium Hot & Cold Drinks" />
+  <meta property="og:description" content="A coffee shop specialized in hot and cold drinks with exceptional quality." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: English (Cormorant Garamond + Nunito Sans) & Arabic (Cairo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito+Sans:wght@300;400;600;700&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container navbar__inner">
+
+      <!-- Logo -->
+      <a href="#home" class="navbar__logo" aria-label="Nova Coffee Home">
+        <span class="logo__icon" aria-hidden="true">☕</span>
+        <span class="logo__text">Nova Coffee</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="navbar__nav" role="navigation" aria-label="Main navigation">
+        <a href="#home"    class="nav__link" data-i18n="nav.home">Home</a>
+        <a href="#about"   class="nav__link" data-i18n="nav.about">About</a>
+        <a href="#menu"    class="nav__link" data-i18n="nav.menu">Menu</a>
+        <a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="navbar__controls">
+        <!-- Language Toggle -->
+        <button class="lang-btn" id="langToggle" aria-label="Switch language">
+          <span class="lang-btn__icon" aria-hidden="true">🌐</span>
+          <span class="lang-btn__label" id="langLabel">العربية</span>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="btn btn--sm btn--cta" data-i18n="nav.cta">Order Now</a>
+
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation" hidden>
+      <a href="#home"    class="mobile-menu__link" data-i18n="nav.home">Home</a>
+      <a href="#about"   class="mobile-menu__link" data-i18n="nav.about">About</a>
+      <a href="#menu"    class="mobile-menu__link" data-i18n="nav.menu">Menu</a>
+      <a href="#contact" class="mobile-menu__link" data-i18n="nav.contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+
+      <!-- Decorative background shapes -->
+      <div class="hero__bg-orb hero__bg-orb--1" aria-hidden="true"></div>
+      <div class="hero__bg-orb hero__bg-orb--2" aria-hidden="true"></div>
+      <div class="hero__noise" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content fade-in">
+
+          <span class="hero__badge" data-i18n="hero.badge">Premium Specialty Coffee</span>
+
+          <h1 class="hero__title" id="heroTitle" data-i18n="hero.title">
+            The Best Hot &<br /><em>Cold Drinks</em> in Town
+          </h1>
+
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            Crafted with passion, served with care. Every sip is an experience designed for you.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary btn--lg" data-i18n="hero.cta">
+              Explore Menu
+            </a>
+            <a href="https://wa.me/201023456789" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg" data-i18n="hero.whatsapp" aria-label="Contact us on WhatsApp">
+              📲 WhatsApp Us
+            </a>
+          </div>
+
+          <!-- Stats strip -->
+          <div class="hero__stats" role="list">
+            <div class="stat" role="listitem">
+              <strong class="stat__num">50+</strong>
+              <span class="stat__label" data-i18n="hero.stat1">Drink Varieties</span>
+            </div>
+            <div class="stat__divider" aria-hidden="true"></div>
+            <div class="stat" role="listitem">
+              <strong class="stat__num">4.9★</strong>
+              <span class="stat__label" data-i18n="hero.stat2">Customer Rating</span>
+            </div>
+            <div class="stat__divider" aria-hidden="true"></div>
+            <div class="stat" role="listitem">
+              <strong class="stat__num">5yr</strong>
+              <span class="stat__label" data-i18n="hero.stat3">Experience</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero__image-wrap fade-in fade-in--delay">
+          <div class="hero__image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700&q=80&auto=format&fit=crop"
+              alt="A beautifully crafted cup of specialty coffee with latte art"
+              class="hero__image"
+              loading="eager"
+              width="700"
+              height="700"
+            />
+            <!-- Floating badge -->
+            <div class="hero__float-badge" aria-hidden="true">
+              <span class="float-badge__icon">☕</span>
+              <div>
+                <strong data-i18n="hero.floatLine1">Freshly Brewed</strong>
+                <small data-i18n="hero.floatLine2">Every Morning</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about section" id="about" aria-labelledby="aboutTitle">
+      <div class="container about__inner">
+
+        <!-- Image side -->
+        <div class="about__images reveal">
+          <div class="about__img-main">
+            <img
+              src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80&auto=format&fit=crop"
+              alt="Inside Nova Coffee café interior with warm lighting"
+              loading="lazy"
+              width="600"
+              height="700"
+            />
+          </div>
+          <div class="about__img-accent">
+            <img
+              src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?w=400&q=80&auto=format&fit=crop"
+              alt="Barista carefully preparing a specialty coffee drink"
+              loading="lazy"
+              width="400"
+              height="300"
+            />
+          </div>
+          <!-- Years badge -->
+          <div class="about__years-badge" aria-label="5 years of experience">
+            <strong class="years__num">5</strong>
+            <span class="years__label" data-i18n="about.yearsBadge">Years of<br/>Excellence</span>
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="about__content reveal reveal--right">
+          <span class="section__eyebrow" data-i18n="about.eyebrow">Our Story</span>
+          <h2 class="section__title" id="aboutTitle" data-i18n="about.title">Crafted With Love,<br />Served With Pride</h2>
+          <p class="about__lead" data-i18n="about.lead">
+            Nova Coffee is a specialty café dedicated to delivering exceptional hot and cold drinks with unmatched quality and a truly memorable experience.
+          </p>
+          <p class="about__body" data-i18n="about.body">
+            Founded with a simple belief — great coffee should be accessible to everyone — we source the finest beans from around the world and prepare each drink with precision and heart. Whether you need your morning espresso or an afternoon iced latte, we've got you covered.
+          </p>
+
+          <!-- Feature pillars -->
+          <ul class="about__pillars" role="list">
+            <li class="pillar" role="listitem">
+              <span class="pillar__icon" aria-hidden="true">🫘</span>
+              <div>
+                <strong data-i18n="about.pillar1Title">Ethically Sourced</strong>
+                <p data-i18n="about.pillar1Desc">Premium beans from responsible farms.</p>
+              </div>
+            </li>
+            <li class="pillar" role="listitem">
+              <span class="pillar__icon" aria-hidden="true">👨‍🍳</span>
+              <div>
+                <strong data-i18n="about.pillar2Title">Expert Baristas</strong>
+                <p data-i18n="about.pillar2Desc">Trained artisans behind every cup.</p>
+              </div>
+            </li>
+            <li class="pillar" role="listitem">
+              <span class="pillar__icon" aria-hidden="true">💛</span>
+              <div>
+                <strong data-i18n="about.pillar3Title">Made With Passion</strong>
+                <p data-i18n="about.pillar3Desc">Every drink is crafted with care and love.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="#menu" class="btn btn--primary" data-i18n="about.cta">Discover Our Menu</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ===================== FEATURED DRINKS SECTION ===================== -->
+    <section class="menu section" id="menu" aria-labelledby="menuTitle">
+      <div class="menu__bg-pattern" aria-hidden="true"></div>
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section__header reveal">
+          <span class="section__eyebrow" data-i18n="menu.eyebrow">What We Serve</span>
+          <h2 class="section__title" id="menuTitle" data-i18n="menu.title">Featured Drinks</h2>
+          <p class="section__subtitle" data-i18n="menu.subtitle">
+            From classic espressos to signature cold brews — there's something for every taste and moment.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="menu__tabs" role="tablist" aria-label="Drink categories">
+          <button class="tab-btn tab-btn--active" role="tab" aria-selected="true"  data-filter="all"  data-i18n="menu.tabAll">All</button>
+          <button class="tab-btn"                 role="tab" aria-selected="false" data-filter="hot"  data-i18n="menu.tabHot">Hot ☕</button>
+          <button class="tab-btn"                 role="tab" aria-selected="false" data-filter="cold" data-i18n="menu.tabCold">Cold 🧊</button>
+        </div>
+
+        <!-- Drinks Grid -->
+        <div class="menu__grid" id="menuGrid" role="list">
+
+          <!-- Card 1 -->
+          <article class="drink-card reveal" data-category="hot" role="listitem">
+            <div class="drink-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80&auto=format&fit=crop"
+                alt="Classic espresso shot served in a white ceramic cup"
+                loading="lazy"
+                width="500"
+                height="360"
+              />
+              <span class="drink-card__badge" data-i18n="menu.badgeHot">Hot</span>
+            </div>
+            <div class="drink-card__body">
+              <h3 class="drink-card__name" data-i18n="menu.drink1Name">Classic Espresso</h3>
+              <p class="drink-card__desc" data-i18n="menu.drink1Desc">Rich, bold, and intense. The soul of every great coffee drink.</p>
+              <div class="drink-card__footer">
+                <span class="drink-card__price">45 EGP</span>
+                <a href="https://wa.me/201023456789?text=I'd like to order a Classic Espresso" target="_blank" rel="noopener" class="btn btn--sm btn--primary" data-i18n="menu.order" aria-label="Order Classic Espresso via WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="drink-card reveal" data-category="cold" role="listitem">
+            <div class="drink-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=80&auto=format&fit=crop"
+                alt="Refreshing iced latte in a tall glass with ice cubes"
+                loading="lazy"
+                width="500"
+                height="360"
+              />
+              <span class="drink-card__badge drink-card__badge--cold" data-i18n="menu.badgeCold">Cold</span>
+            </div>
+            <div class="drink-card__body">
+              <h3 class="drink-card__name" data-i18n="menu.drink2Name">Iced Latte</h3>
+              <p class="drink-card__desc" data-i18n="menu.drink2Desc">Smooth espresso over ice, finished with creamy cold milk.</p>
+              <div class="drink-card__footer">
+                <span class="drink-card__price">65 EGP</span>
+                <a href="https://wa.me/201023456789?text=I'd like to order an Iced Latte" target="_blank" rel="noopener" class="btn btn--sm btn--primary" data-i18n="menu.order" aria-label="Order Iced Latte via WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="drink-card reveal" data-category="hot" role="listitem">
+            <div class="drink-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&q=80&auto=format&fit=crop"
+                alt="Creamy cappuccino with latte art in a ceramic mug"
+                loading="lazy"
+                width="500"
+                height="360"
+              />
+              <span class="drink-card__badge" data-i18n="menu.badgeHot">Hot</span>
+            </div>
+            <div class="drink-card__body">
+              <h3 class="drink-card__name" data-i18n="menu.drink3Name">Velvety Cappuccino</h3>
+              <p class="drink-card__desc" data-i18n="menu.drink3Desc">Perfect balance of espresso, steamed milk, and silky foam.</p>
+              <div class="drink-card__footer">
+                <span class="drink-card__price">55 EGP</span>
+                <a href="https://wa.me/201023456789?text=I'd like to order a Cappuccino" target="_blank" rel="noopener" class="btn btn--sm btn--primary" data-i18n="menu.order" aria-label="Order Cappuccino via WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="drink-card reveal" data-category="cold" role="listitem">
+            <div class="drink-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500&q=80&auto=format&fit=crop"
+                alt="Cold brew coffee in a glass jar with ice"
+                loading="lazy"
+                width="500"
+                height="360"
+              />
+              <span class="drink-card__badge drink-card__badge--cold" data-i18n="menu.badgeCold">Cold</span>
+              <span class="drink-card__tag" data-i18n="menu.tagPopular">Popular</span>
+            </div>
+            <div class="drink-card__body">
+              <h3 class="drink-card__name" data-i18n="menu.drink4Name">Cold Brew</h3>
+              <p class="drink-card__desc" data-i18n="menu.drink4Desc">Steeped for 18 hours for a smooth, low-acidity cold coffee.</p>
+              <div class="drink-card__footer">
+                <span class="drink-card__price">70 EGP</span>
+                <a href="https://wa.me/201023456789?text=I'd like to order a Cold Brew" target="_blank" rel="noopener" class="btn btn--sm btn--primary" data-i18n="menu.order" aria-label="Order Cold Brew via WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="drink-card reveal" data-category="hot" role="listitem">
+            <div class="drink-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80&auto=format&fit=crop"
+                alt="Matcha latte with a beautiful green color in a ceramic cup"
+                loading="lazy"
+                width="500"
+                height="360"
+              />
+              <span class="drink-card__badge" data-i18n="menu.badgeHot">Hot</span>
+              <span class="drink-card__tag" data-i18n="menu.tagNew">New</span>
+            </div>
+            <div class="drink-card__body">
+              <h3 class="drink-card__name" data-i18n="menu.drink5Name">Matcha Latte</h3>
+              <p class="drink-card__desc" data-i18n="menu.drink5Desc">Japanese ceremonial grade matcha with warm oat milk.</p>
+              <div class="drink-card__footer">
+                <span class="drink-card__price">75 EGP</span>
+                <a href="https://wa.me/201023456789?text=I'd like to order a Matcha Latte" target="_blank" rel="noopener" class="btn btn--sm btn--primary" data-i18n="menu.order" aria-label="Order Matcha Latte via WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="drink-card reveal" data-category="cold" role="listitem">
+            <div class="drink-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=500&q=80&auto=format&fit=crop"
+                alt="Refreshing fruit iced tea in a clear glass with mint garnish"
+                loading="lazy"
+                width="500"
+                height="360"
+              />
+              <span class="drink-card__badge drink-card__badge--cold" data-i18n="menu.badgeCold">Cold</span>
+            </div>
+            <div class="drink-card__body">
+              <h3 class="drink-card__name" data-i18n="menu.drink6Name">Fruit Iced Tea</h3>
+              <p class="drink-card__desc" data-i18n="menu.drink6Desc">A vibrant blend of fresh fruit and premium black tea over ice.</p>
+              <div class="drink-card__footer">
+                <span class="drink-card__price">50 EGP</span>
+                <a href="https://wa.me/201023456789?text=I'd like to order a Fruit Iced Tea" target="_blank" rel="noopener" class="btn btn--sm btn--primary" data-i18n="menu.order" aria-label="Order Fruit Iced Tea via WhatsApp">Order</a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /menuGrid -->
+
+      </div>
+    </section>
+
+
+    <!-- ===================== TESTIMONIAL STRIP ===================== -->
+    <section class="testimonials section--sm" aria-labelledby="testimonialTitle">
+      <div class="container">
+        <h2 class="sr-only" id="testimonialTitle" data-i18n="testimonials.title">What our customers say</h2>
+        <div class="testimonials__track">
+          <blockquote class="testimonial reveal">
+            <p data-i18n="testimonials.t1">"The best cold brew I've ever had. Nova Coffee has become my daily ritual."</p>
+            <cite>— Ahmed K.</cite>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p data-i18n="testimonials.t2">"Incredible atmosphere and even better coffee. Highly recommend the matcha latte!"</p>
+            <cite>— Nour M.</cite>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <p data-i18n="testimonials.t3">"Quick service, wonderful staff, and drinks that taste like they were made with pure love."</p>
+            <cite>— Sara H.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section class="contact section" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact__inner">
+
+        <!-- Left: Info -->
+        <div class="contact__info reveal">
+          <span class="section__eyebrow" data-i18n="contact.eyebrow">Get In Touch</span>
+          <h2 class="section__title" id="contactTitle" data-i18n="contact.title">We'd Love to<br />Hear From You</h2>
+          <p class="contact__lead" data-i18n="contact.lead">
+            Have a question, want to make a reservation, or simply craving a good cup? Reach out — we're always happy to help.
+          </p>
+
+          <!-- Contact Details -->
+          <address class="contact__details">
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">📞</div>
+              <div>
+                <span class="contact-item__label" data-i18n="contact.phoneLabel">Phone</span>
+                <a href="tel:+201023456789" class="contact-item__value" dir="ltr">01023456789</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">✉️</div>
+              <div>
+                <span class="contact-item__label" data-i18n="contact.emailLabel">Email</span>
+                <a href="mailto:novacoffee@gmail.com" class="contact-item__value">novacoffee@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">📍</div>
+              <div>
+                <span class="contact-item__label" data-i18n="contact.locationLabel">Location</span>
+                <span class="contact-item__value" data-i18n="contact.locationValue">Alexandria, Egypt</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">🕐</div>
+              <div>
+                <span class="contact-item__label" data-i18n="contact.hoursLabel">Opening Hours</span>
+                <span class="contact-item__value" data-i18n="contact.hoursValue">Daily: 7:00 AM – 11:00 PM</span>
+              </div>
+            </div>
+          </address>
+
+          <!-- Social / WhatsApp CTA -->
+          <a
+            href="https://wa.me/201023456789?text=Hello Nova Coffee! I'd love to know more."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--whatsapp btn--lg"
+            data-i18n="contact.whatsappBtn"
+          >
+            📲 Chat on WhatsApp
+          </a>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact__form-wrap reveal reveal--right">
+          <form class="contact__form" id="contactForm" novalidate aria-label="Contact form">
+            <div class="form-group">
+              <label for="name" data-i18n="contact.formName">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+                aria-required="true"
+                data-i18n-placeholder="contact.formNamePlaceholder"
+                placeholder="e.g. Ahmed Mohamed"
+              />
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="contact.formEmail">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                data-i18n-placeholder="contact.formEmailPlaceholder"
+                placeholder="you@example.com"
+              />
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="contact.formMessage">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                aria-required="true"
+                data-i18n-placeholder="contact.formMsgPlaceholder"
+                placeholder="Write your message here…"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="contact.formSubmit">
+              Send Message
+            </button>
+            <div class="form__success" id="formSuccess" role="alert" aria-live="polite" hidden data-i18n="contact.formSuccess">
+              ✅ Message sent! We'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+
+      <!-- Brand -->
+      <div class="footer__brand">
+        <a href="#home" class="navbar__logo footer__logo" aria-label="Nova Coffee home">
+          <span class="logo__icon" aria-hidden="true">☕</span>
+          <span class="logo__text">Nova Coffee</span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">Brewing happiness, one cup at a time.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <h3 class="footer__nav-title" data-i18n="footer.linksTitle">Quick Links</h3>
+        <a href="#home"    data-i18n="nav.home">Home</a>
+        <a href="#about"   data-i18n="nav.about">About</a>
+        <a href="#menu"    data-i18n="nav.menu">Menu</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <!-- Contact Info -->
+      <address class="footer__contact">
+        <h3 class="footer__nav-title" data-i18n="footer.contactTitle">Contact Us</h3>
+        <a href="tel:+201023456789" dir="ltr">📞 01023456789</a>
+        <a href="mailto:novacoffee@gmail.com">✉️ novacoffee@gmail.com</a>
+        <span data-i18n="contact.locationValue">📍 Alexandria, Egypt</span>
+      </address>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>
+        <span data-i18n="footer.copy">© 2025 Nova Coffee. All rights reserved.</span>
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
